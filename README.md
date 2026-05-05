@@ -23,7 +23,7 @@ A clone of the FoodPanda food delivery and ordering platform.
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/yourusername/foodpanda-clone.git
+   git clone https://github.com/irfanzahoor/FoodPanda-Clone.git
 
 ## Usage
 Detailed instructions on how to use the FoodPanda clone locally or deploy it to a server.
